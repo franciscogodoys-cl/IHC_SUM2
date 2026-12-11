@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>P0 Venta guiada (asesor) | Prototipo académico IHC</title>
+  <link rel="stylesheet" href="../compartido/css/base.css">
+  <link rel="stylesheet" href="css/flujo1.css">
+</head>
+<body class="vista-ipad">
+  <main class="pantalla pantalla-ipad">
+    <h1>Venta guiada</h1>
+    <p class="instruccion">Ingresa el RUT del cliente para revisar si tiene cuenta.</p>
+
+    <!-- Lo valida el JS del flujo, no envia datos -->
+    <form id="form-buscar">
+      <div class="campo">
+        <label for="rut-cliente">RUT del cliente</label>
+        <span class="ejemplo" id="ej-rut">Ejemplo de prueba: 12.345.678-5</span>
+        <input id="rut-cliente" name="rut" inputmode="text" autocomplete="off"
+               aria-describedby="ej-rut err-rut" value="12.345.678-5">
+        <p class="mensaje-error" id="err-rut" role="alert"></p>
+      </div>
+      <button class="boton boton-principal" type="submit">Buscar cliente</button>
+    </form>
+
+    <section id="resultado" class="resultado" hidden aria-live="polite">
+      <div class="alerta-sin-cuenta">
+        <strong>Este RUT no tiene cuenta en Falabella.com.</strong>
+        Pídele al cliente que escanee el código con su celular para crearla.
+      </div>
+      <div class="qr-caja">
+        <svg class="qr-simulado" viewBox="0 0 21 21" role="img" aria-label="Código QR simulado">
+          <title>Código QR simulado (no escaneable)</title>
+          <g id="qr-modulos"></g>
+        </svg>
+        <p class="qr-nota">QR simulado para el prototipo</p>
+      </div>
+      <a class="boton boton-principal" id="simular-escaneo" href="p1-bienvenida.html">Simular escaneo en el celular</a>
+      <button class="boton boton-secundario" type="button" id="nueva-busqueda">Buscar otro RUT</button>
+    </section>
+  </main>
+
+  <script src="../compartido/js/app.js"></script>
+  <script src="../compartido/js/validaciones.js"></script>
+  <script src="js/flujo1.js"></script>
+  <!-- Inicia la logica de esta pantalla -->
+  <script>Flujo1.pantallaAsesor();</script>
+</body>
+</html>
