@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>P1 Bienvenida | Prototipo académico IHC</title>
+  <link rel="stylesheet" href="../compartido/css/base.css">
+  <link rel="stylesheet" href="css/flujo1.css">
+</head>
+<body>
+  <main class="pantalla">
+    <!-- Volver y Escuchar los conecta App.iniciar -->
+    <div class="barra">
+      <span></span>
+      <button class="enlace-boton" type="button" data-boton-escuchar aria-label="Escuchar las instrucciones de esta pantalla">🔊 Escuchar</button>
+    </div>
+
+    <!-- Texto que lee el boton Escuchar -->
+    <div data-escuchar>
+      <h1>Crea tu cuenta en 5 pasos</h1>
+      <p class="instruccion">Te vamos a pedir tus datos de a uno. Puedes volver atrás cuando quieras sin perder lo que escribiste.</p>
+
+      <div class="tarjeta">
+        <strong>Vas a necesitar</strong>
+        <ul class="lista-simple">
+          <li>Tu celular</li>
+          <li>Tu correo electrónico, solo si tienes. No es obligatorio</li>
+        </ul>
+        <p class="tiempo">Toma cerca de 5 minutos.</p>
+      </div>
+
+      <details class="ayuda">
+        <summary>¿Para qué piden mis datos?</summary>
+        <p>Los usamos para enviarte tus boletas y los avisos de tus compras, por WhatsApp o por correo, como tú prefieras. No los compartimos con otras personas.</p>
+      </details>
+    </div>
+
+    <div class="acciones">
+      <a class="boton boton-principal" href="p2-datos-personales.html">Comenzar</a>
+    </div>
+  </main>
+
+  <script src="../compartido/js/app.js"></script>
+  <!-- Inicia la logica de esta pantalla -->
+  <script>App.iniciar();</script>
+</body>
+</html>
